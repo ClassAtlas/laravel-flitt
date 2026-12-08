@@ -5,6 +5,8 @@ All notable changes to `class-atlas/laravel-flitt` are listed here. The format f
 
 ## [Unreleased]
 
+## [1.0.0-beta.2] - 2026-12-08
+
 ### Added
 
 - Support for PHP 8.6.
@@ -48,5 +50,6 @@ handle callbacks. Capture, reverse, the transaction list and payouts follow in l
 - The enums `OrderStatus`, `TranType`, `CaptureStatus`, `ReverseStatus`, `Currency`, `Lang`, `PaymentSystem` and
   `PaymentMethod`. A value this version does not know reads as `null` and never breaks parsing.
 
-[Unreleased]: https://github.com/ClassAtlas/laravel-flitt/compare/v1.0.0-beta.1...HEAD
+[Unreleased]: https://github.com/ClassAtlas/laravel-flitt/compare/v1.0.0-beta.2...HEAD
+[1.0.0-beta.2]: https://github.com/ClassAtlas/laravel-flitt/compare/v1.0.0-beta.1...v1.0.0-beta.2
 [1.0.0-beta.1]: https://github.com/ClassAtlas/laravel-flitt/releases/tag/v1.0.0-beta.1
