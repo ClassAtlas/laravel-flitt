@@ -19,9 +19,9 @@ name here can be looked up in [Flitt's documentation](https://docs.flitt.com).
 
 ## Supported versions
 
-| Package | Laravel | PHP      |
-|---------|---------|----------|
-| 1.x     | 13      | 8.4, 8.5 |
+| Package | Laravel | PHP           |
+|---------|---------|---------------|
+| 1.x     | 13      | 8.4, 8.5, 8.6 |
 
 Every combination is tested in CI with the lowest and the latest allowed dependencies. [SUPPORT.md](SUPPORT.md) says
 when versions are added and dropped.
