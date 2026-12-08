@@ -5,10 +5,10 @@ today; this page says how that list is chosen and when it changes.
 
 ## Which versions are supported
 
-| Dependency | Versions     |
-|------------|--------------|
-| Laravel    | 13           |
-| PHP        | 8.4, 8.5     |
+| Dependency | Versions      |
+|------------|---------------|
+| Laravel    | 13            |
+| PHP        | 8.4, 8.5, 8.6 |
 | Saloon     | 4, from 4.5.1 |
 
 - **Laravel:** every major that still receives security fixes from Laravel
@@ -33,6 +33,7 @@ everyone else that the floor moved.
 | Laravel 13 | 2028-03-17            | In the first major on or after that day |
 | PHP 8.4    | 2028-12-31            | In the first major on or after that day |
 | PHP 8.5    | 2029-12-31            | In the first major on or after that day |
+| PHP 8.6    | 2030-12-31            | In the first major on or after that day |
 
 ## What "supported" means
 

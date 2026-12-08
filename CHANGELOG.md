@@ -5,6 +5,10 @@ All notable changes to `class-atlas/laravel-flitt` are listed here. The format f
 
 ## [Unreleased]
 
+### Added
+
+- Support for PHP 8.6.
+
 ## [1.0.0-beta.1] - 2026-11-08
 
 The first beta: what an app needs to take card payments through Flitt's hosted checkout, charge saved cards, and

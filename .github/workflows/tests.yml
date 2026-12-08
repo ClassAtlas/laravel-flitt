@@ -21,7 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ ubuntu-latest ]
-        php: [ '8.4', '8.5' ]
+        php: [ '8.4', '8.5', '8.6' ]
         dependencies: [ lowest, latest ]
         include:
           - os: windows-latest
@@ -55,9 +55,9 @@ jobs:
       - name: Tests
         run: php vendor/bin/pest --ci
 
-  # The next PHP, ahead of its release. It never blocks a merge: it only shows what to fix before PHP 8.6 is supported.
+  # The next PHP, ahead of its release. It never blocks a merge: it only shows what to fix before PHP 8.7 is supported.
   canary:
-    name: PHP 8.6 canary · Laravel 13 · latest
+    name: PHP 8.7 canary · Laravel 13 · latest
     runs-on: ubuntu-latest
     continue-on-error: true
 
@@ -70,7 +70,7 @@ jobs:
       - name: Setup PHP
         uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
         with:
-          php-version: '8.6'
+          php-version: '8.7'
           extensions: fileinfo
           tools: composer:v2
           coverage: none
