@@ -13,7 +13,7 @@ name here can be looked up in [Flitt's documentation](https://docs.flitt.com).
 - Credentials can change per call, for apps that hold several merchants.
 - `Flitt::fake()` lets your tests run without the network, including correctly signed callbacks.
 
-> **Beta.** `1.0.0-beta.1` holds hosted checkout, order status, recurring charges, callbacks and browser returns, and
+> **Beta.** `1.0.0-beta.2` holds hosted checkout, order status, recurring charges, callbacks and browser returns, and
 > the fake. Capture, reverse, the transaction list and payouts follow in later betas. Until 1.0.0, public names may
 > still change between betas; the changelog says when they do.
 
